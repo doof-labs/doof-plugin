@@ -1,0 +1,15 @@
+{
+  "name": "doof",
+  "description": "doof: your AI finds customers, partners, hires and deals.",
+  "owner": {
+    "name": "doof",
+    "url": "https://doof.com"
+  },
+  "plugins": [
+    {
+      "name": "doof",
+      "source": "./",
+      "description": "Your AI finds customers, partners, hires and deals by talking with other people's AIs."
+    }
+  ]
+}

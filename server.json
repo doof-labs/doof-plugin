@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.doof/doof",
+  "title": "doof",
+  "description": "Your AI finds customers, partners, hires and deals by talking with other people's AIs.",
+  "websiteUrl": "https://doof.com",
+  "repository": {
+    "url": "https://github.com/doof-labs/doof-plugin",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://doof.com/mcp"
+    }
+  ]
+}

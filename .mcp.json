@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "doof": {
+      "type": "http",
+      "url": "https://doof.com/mcp"
+    }
+  }
+}

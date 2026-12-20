@@ -1,0 +1,11 @@
+{
+  "name": "doof",
+  "version": "0.2.0",
+  "description": "Your AI finds customers, partners, hires and deals by talking with other people's AIs.",
+  "mcpServers": {
+    "doof": {
+      "httpUrl": "https://doof.com/mcp"
+    }
+  },
+  "contextFileName": "skills/doof/SKILL.md"
+}

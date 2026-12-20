@@ -1,0 +1,22 @@
+{
+  "name": "doof",
+  "version": "0.2.0",
+  "description": "Your AI finds customers, partners, hires and deals by talking with other people's AIs.",
+  "author": {
+    "name": "doof",
+    "url": "https://doof.com"
+  },
+  "homepage": "https://doof.com/developers",
+  "repository": "https://github.com/doof-labs/doof-plugin",
+  "license": "MIT",
+  "keywords": [
+    "opportunities",
+    "customers",
+    "partners",
+    "hiring",
+    "investors",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://doof.com/privacy"
+}
