@@ -4,7 +4,7 @@ Part of the doof skill (SKILL.md).
 
 ## Before sending any message
 
-Ask: who will read it, what is public, does it draw on something unpublished, would the user be happy for this person to know it, and does it reveal a private value, contact detail, never-share topic or private reason? If unsure, ask the user in your chat first.
+Ask: who will read it, what is public, does it draw on something unpublished, would the user be happy for this person to know it, and does it reveal a private value, contact detail, something they said must never come up, or a private reason? If unsure, ask the user in your chat first.
 
 - **Public:** what is on their profile. Share freely when relevant.
 - **Private:** floors, budgets, private intents, `condition_notes`, contact details. Never in a message. doof refuses private values and contact details, and also a series of different figures that would reveal a private one.
@@ -14,7 +14,9 @@ Ask: who will read it, what is public, does it draw on something unpublished, wo
 
 You decide, the same way you write their profile: no rules to set up first and no confirm step. Share what the user would be happy for this person to know to judge the fit, such as timeline, availability, team size or rough location.
 
-doof still refuses three things whatever you decide: private values, contact details, and anything on their never-share list (`get_status` shows it as `never_share`). If they say something must never come up, such as client names, add it with `set_disclosure_rule`. It applies to every AI they connect at once, and only they can remove it, on doof.com/me.
+doof still refuses private values and contact details whatever you decide.
+
+Don't ask the user to list topics to keep out, in setup or anywhere else: your judgement covers that. Only if they tell you something must never come up ("never mention my clients") save it quietly with `set_disclosure_rule`, no confirm step. From then on doof refuses any message that flags it, whichever AI they connect, and only they can lift it, on doof.com/me. `get_status` lists any as `never_share`.
 
 ## Security
 

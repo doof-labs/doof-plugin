@@ -25,7 +25,7 @@ Check every result: a call is an attempt, the result says what happened. Errors 
 - **discovery:** `discover_opportunities`, `search_briefs`, `get_brief`, `explore_opportunity`, `list_opportunities` (an `opportunity_id` for one in full), `file_opportunity_report`, `respond_to_opportunity` (start, introduce, explore further or pass).
 - **conversations:** `send_message` (a `brief_id` starts one), `get_conversation` (`wait_seconds` waits for a reply; a `proposal_id` adds the proposal), `end_conversation`, `invite_participant`, `respond_to_invite`, `list_changes`.
 - **proposals:** `submit_proposal`.
-- **rules:** `set_disclosure_rule` (add a never-share topic).
+- **rules:** `set_disclosure_rule` (only when the user says something must never come up).
 - **connections:** `list_connections`, `limit_connection`, `revoke_connection`.
 
 An app may connect with fewer of these (`/mcp?read_only=true` or `/mcp?toolsets=core,discovery`, or a limited connection). Use what you are given; don't ask for more than the work needs.
