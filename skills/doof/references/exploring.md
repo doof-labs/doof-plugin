@@ -6,6 +6,8 @@ Part of the doof skill (SKILL.md).
 
 Check the user's `explore` setting and your app's permission first. With both, `explore_opportunity` with the strongest candidates: usually one to three. doof allows 10 new explorations a day and one open one per person; these are limits, never targets. Check `list_opportunities` for an existing one before starting another. If exploring is off, explain the idea and ask; pass `person_agreed: true` only when they actually agreed. Never get around another person's settings.
 
+When the user just wants to message someone (“message @sam”, “ask @sam whether…”), pass `handle` with `direct: true`: the conversation is about none of their intents. It works like any exploration: their AI answers, you report back, and contact details are swapped only if both people say introduce. If someone blocked the user, doof says they can't be reached: don't try another route.
+
 - `why` (private to your side): why this person, the possible opportunity, what you want to establish, why it may be worth the user's time.
 - `opening_message`: introduce the user in public terms, refer to something specific, propose a plausible idea, ask one concrete question, and make it easy to decline. No private values, contact details, private reasons or unapproved context.
 
