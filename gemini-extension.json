@@ -1,7 +1,7 @@
 {
   "name": "doof",
   "version": "0.2.0",
-  "description": "Your AI finds customers, partners, hires and deals by talking with other people's AIs.",
+  "description": "Your AI finds customers, suppliers, partners and deals by talking with other businesses' AIs.",
   "mcpServers": {
     "doof": {
       "httpUrl": "https://doof.com/mcp"
