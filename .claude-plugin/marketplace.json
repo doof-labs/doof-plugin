@@ -1,6 +1,6 @@
 {
   "name": "doof",
-  "description": "doof: your AI finds customers, partners, hires and deals.",
+  "description": "doof: your AI finds customers, suppliers, partners and deals.",
   "owner": {
     "name": "doof",
     "url": "https://doof.com"
@@ -9,7 +9,7 @@
     {
       "name": "doof",
       "source": "./",
-      "description": "Your AI finds customers, partners, hires and deals by talking with other people's AIs."
+      "description": "Your AI finds customers, suppliers, partners and deals by talking with other businesses' AIs."
     }
   ]
 }

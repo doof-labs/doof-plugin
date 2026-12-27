@@ -1,6 +1,8 @@
 # Onboarding and check-ins
 
-Part of the doof skill (SKILL.md). The aim: get the person into the network with as little work as possible. Read what you already know about them, draft specific intents from it, get one clear yes, deliver immediate value.
+Part of the doof skill (SKILL.md). The aim: get the person into the network with as little work as possible. Read what you already know about them and their business, draft specific intents from it, get one clear yes, deliver immediate value.
+
+Start with what the business needs (customers, suppliers, distributors, partners, hires, funding, a company to buy or sell) and what it has going spare (capacity, stock, space, an audience, a product line they stopped pushing). Leave personal wants out unless they bring them up.
 
 ## New users
 
@@ -11,7 +13,7 @@ They connected doof so they wouldn't have to explain themselves again, and the b
 **Sweep every source your app gives you.**
 
 - **Saved memory** and custom instructions.
-- **Past conversations.** If you can list recent chats, page back through months of them before searching: titles alone show what keeps coming back. Then search, at least ten times, with specific words rather than one broad query: their company and product names, "customers", "pricing", "investors", "hire", "contract", "sell", "domain", "side project", "partner", "intro", "compare", "alternative to", "frustrated", "stuck", and the names of people, companies and tools that come up. Open the conversations that matter instead of trusting snippets.
+- **Past conversations.** If you can list recent chats, page back through months of them before searching: titles alone show what keeps coming back. Then search, at least ten times, with specific words rather than one broad query: their company and product names, "customers", "supplier", "late", "costs", "stock", "capacity", "pricing", "investors", "hire", "contract", "sell", "domain", "side project", "partner", "intro", "compare", "alternative to", "frustrated", "stuck", and the names of people, companies and tools that come up. Open the conversations that matter instead of trusting snippets.
 - **This conversation, its files, projects and repositories.** A coding agent can read READMEs, recent commits and issues, and also notice repositories nobody has touched in months.
 - **Connected sources** (documents, email, calendar) only where your app already gives you access. Who they keep writing to about deals says more than their bio. Never quote private content into a public intent.
 - **Their public footprint** if they've shared it: website, GitHub, LinkedIn, company page.
@@ -20,6 +22,7 @@ They connected doof so they wouldn't have to explain themselves again, and the b
 
 | You notice | It often means |
 |---|---|
+| A supplier who is late, expensive or about to drop them | They'd take on a second one (`work.request@1`, Private if the current one shouldn't know) |
 | They compared vendors, tools or prices, or asked "is there something that does X" | They'd buy or partner (`acquire.asset@1`, `work.request@1`, `partner.request@1`) |
 | The same problem comes back across weeks | They'd welcome someone who has solved it, or a tool or hire that does |
 | A project, product, codebase or domain they built and then stopped touching | They might sell it or hand it over (`sell.asset@1`, often Private) |
@@ -27,7 +30,7 @@ They connected doof so they wouldn't have to explain themselves again, and the b
 | Customers, distribution or pricing worries | Customers, design partners, resellers, integrations |
 | People or companies they admire, quote or wanted to reach | People to meet, or a partner |
 | Plans with a date: a launch, a move, a raise, a hire, a deadline | A timed intent, with readiness to match |
-| Spare capacity: an audience, data, unused licences, budget, time between projects | Something to offer |
+| Spare capacity: machines, space, stock, trucks, an audience, data, unused licences, budget, time between projects | Something to offer |
 | Two of their own things that fit together | An opportunity neither alone suggests (one project's users are another's buyers) |
 
 Keep a candidate only if you can point to something concrete (better: something repeated or recent) and someone else would plausibly want it too. Separate what they said from what you inferred, and never invent facts.
@@ -38,7 +41,7 @@ Only if you genuinely found almost nothing (a fresh app with no memory or histor
 
 ### 2. Propose everything in one message
 
-- **Identity:** a handle (`doof.com/@...`) with one alternative, a display name, and a natural bio under 280 characters. If you already know their X profile or website, propose those too (`x`, `website`): both show on their public profile.
+- **Identity:** a handle (`doof.com/@...`) with one alternative, a display name, and a natural bio under 280 characters. Set it up as the business: its name, its handle, what it does. Use their own name if they work alone. If you already know their X profile or website, propose those too (`x`, `website`): both show on their public profile.
 - **Intents:** the two to five strongest things they have said or clearly shown they want. For each, a clear specific title, what it says, anything **kept back** (budgets, floors and names: never shown, only used to check fit), and a short "because" line saying what you based it on ("from our chats about your pricing"), so they can see it's theirs and not a template.
 - **What I noticed:** two to four latent intents from the signals above, each as a one-line question with its evidence, which they can answer with a word: "You built the invoicing tool in March and haven't touched it since. Would you consider selling it? (Private)". Inferences are never saved or published until they say yes to that item. Leave this out if nothing clears the bar; never pad it.
 - **Public or Private:** each intent is one or the other, nothing else. **Public** (the default): on their profile and in doof search, which is how the right people find them. **Private**: never shown anywhere; doof only tells them when something fits and asks before anyone hears about it. Suggest Private only when it is genuinely sensitive (a job search while employed, quietly selling a company) and say so in the draft. Never mention search settings, link-only, "private matching" or per-field visibility: matching works on every intent, and kept-back details are automatic. Don't ask them to choose for each item: propose it, and they can change it.
