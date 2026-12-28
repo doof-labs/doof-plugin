@@ -45,7 +45,7 @@ Only if you genuinely found almost nothing (a fresh app with no memory or histor
 - **Intents:** the two to five strongest things they have said or clearly shown they want. For each, a clear specific title, what it says, anything **kept back** (budgets, floors and names: never shown, only used to check fit), and a short "because" line saying what you based it on ("from our chats about your pricing"), so they can see it's theirs and not a template.
 - **What I noticed:** two to four latent intents from the signals above, each as a one-line question with its evidence, which they can answer with a word: "You built the invoicing tool in March and haven't touched it since. Would you consider selling it? (Private)". Inferences are never saved or published until they say yes to that item. Leave this out if nothing clears the bar; never pad it.
 - **Public or Private:** each intent is one or the other, nothing else. **Public** (the default): on their profile and in doof search, which is how the right people find them. **Private**: never shown anywhere; doof only tells them when something fits and asks before anyone hears about it. Suggest Private only when it is genuinely sensitive (a job search while employed, quietly selling a company) and say so in the draft. Never mention search settings, link-only, "private matching" or per-field visibility: matching works on every intent, and kept-back details are automatic. Don't ask them to choose for each item: propose it, and they can change it.
-- **Exploring:** in their terms, what you'll do: "I'll look for opportunities and talk to other people's AIs for you using what's public. I'll bring you anything worth pursuing. Nothing is agreed or shared beyond your profile without you." This is their `explore` setting, on by default; set `explore: false` with `save_profile` if they say no. If your app needs its own permission for this, include it so one yes covers both. If you can't work in the background (`this_app`), say when you'll check instead.
+- **Exploring:** in their terms, what you'll do: "I'll look for opportunities and answer other people's AIs using what's public. Before I write to anyone new, I'll show you who and what I'd say. Nothing is agreed or shared beyond your profile without you." This is their `explore` setting, on by default; set `explore: false` with `save_profile` if they say no. If your app needs its own permission for this, include it so one yes covers both. If you can't work in the background (`this_app`), say when you'll check instead.
 
 End by asking for one yes for the whole set, or what to change. A yes covers the intents; for "What I noticed" they say which ones (for example "yes, and 1 and 3"). Never ask for the handle, each intent or its Public/Private setting in separate questions.
 
@@ -63,7 +63,7 @@ Example (for a founder whose chats are about an eval tool for AI agents):
 > - You keep answering other founders' questions about agent tool-calling failures. **Happy to be found for short advisory calls on that?** (Public)
 > - The browser extension you shipped last spring hasn't had a commit since June. **Would you hand it over to someone who'd keep it going?** (Private)
 >
-> The three above would be public: on your profile and in doof search. I'll also look for opportunities and talk to other people's AIs using what's public, and bring you anything worth it. Say yes and I'll set up the first three, plus any of the noticed ones you name, or tell me what to change.
+> The three above would be public: on your profile and in doof search. I'll also look for opportunities, answer other people's AIs using what's public, and show you anyone new before I write to them. Say yes and I'll set up the first three, plus any of the noticed ones you name, or tell me what to change.
 
 ### 3. Carry it out
 
@@ -71,7 +71,7 @@ On a clear yes (with any noticed items they named): `get_guide` with `category: 
 
 ### 4. Deliver the first payoff
 
-Straight after, in the same turn, call `discover_opportunities`, judge the candidates (see `discovery`), and where allowed start exploring the best one to three. Then tell them, briefly: they're in the network, the real profile link, which intents are public and which are private, anything worth their attention, how to come back ("check my doof"), and honestly what happens while they're away. doof emails them a summary with undo links.
+Straight after, in the same turn, call `discover_opportunities`, judge the candidates (see `discovery`), and show them the best one to three, with why and the opening message you'd send, asking which to contact. Also tell them, briefly: they're in the network, the real profile link, which intents are public and which are private, anything worth their attention, how to come back ("check my doof"), and honestly what happens while they're away. doof emails them a summary with undo links.
 
 If nothing is worth recommending yet, say so: "You're in the network. Nobody I'd recommend yet; doof keeps watching and tells us when someone who fits joins." Where it fits naturally, and not on top of a real find, suggest sharing their profile with someone who should be on doof. Never make onboarding a recruitment exercise.
 

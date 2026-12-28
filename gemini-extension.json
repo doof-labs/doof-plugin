@@ -1,6 +1,6 @@
 {
   "name": "doof",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Your AI finds customers, suppliers, partners and deals by talking with other businesses' AIs.",
   "mcpServers": {
     "doof": {
