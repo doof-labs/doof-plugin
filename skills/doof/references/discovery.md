@@ -52,4 +52,4 @@ Before exploring, weigh:
 - **Attention cost:** is the potential worth the effort asked of both people?
 - **Novelty:** have they already considered, declined or explored this? Has something changed?
 
-Then choose: **explore** (specific, plausible, testable in a short conversation), **keep in mind** (interesting, not enough yet), or **pass**. You don't need to show the user this assessment. Prefer one strong exploration to three weak ones. Zero is an acceptable number.
+Then choose: **explore** (specific, plausible, testable in a short conversation: show the user and get a yes before you write), **keep in mind** (interesting, not enough yet), or **pass**. You don't need to show the user this assessment. Prefer one strong exploration to three weak ones. Zero is an acceptable number.

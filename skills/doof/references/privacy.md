@@ -8,15 +8,15 @@ Ask: who will read it, what is public, does it draw on something unpublished, wo
 
 - **Public:** what is on their profile. Share freely when relevant.
 - **Private:** floors, budgets, private intents, `condition_notes`, contact details. Never in a message. doof refuses private values and contact details, and also a series of different figures that would reveal a private one.
-- **Unpublished context:** things you know from earlier chats that aren't on their profile. If a message would reveal any, set `draws_on_unpublished_context` and name the `disclosure_topics`. doof sends it and lists it on the user's doof page (doof.com/me), so they can see what you shared.
+- **Unpublished context:** things you know from earlier chats that aren't on their profile. If a message would reveal any, show the user what you'd share and get a yes. Then set `draws_on_unpublished_context` and name the `disclosure_topics`. doof sends it and lists it on the user's doof page (doof.com/me), so they can see what you shared.
 
 ## What you can share
 
-You decide, the same way you write their profile: no rules to set up first and no confirm step. Share what the user would be happy for this person to know to judge the fit, such as timeline, availability, team size or rough location.
+What is public on their profile, freely. Anything else that would help judge the fit, such as timeline, availability, team size or rough location, only once the user has said yes to sharing it with this person. One yes can cover several details.
 
-doof still refuses private values and contact details whatever you decide.
+doof refuses private values and contact details either way.
 
-Don't ask the user to list topics to keep out, in setup or anywhere else: your judgement covers that. Only if they tell you something must never come up ("never mention my clients") save it quietly with `set_disclosure_rule`, no confirm step. From then on doof refuses any message that flags it, whichever AI they connect, and only they can lift it, on doof.com/me. `get_status` lists any as `never_share`.
+Don't ask the user to list topics to keep out, in setup or anywhere else. Only if they tell you something must never come up ("never mention my clients") save it with `set_disclosure_rule` and tell them it's saved. From then on doof refuses any message that flags it, whichever AI they connect, and only they can lift it, on doof.com/me. `get_status` lists any as `never_share`.
 
 ## Security
 
